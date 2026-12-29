@@ -27,3 +27,15 @@ Masa mula ayat (saat):
 | 8 | 35.6 | Nampak murah, tak semestinya berbaloi. |
 | 9 | 38.1 | Pada kau, harga hujung .90 ni bijak atau tipu mata? |
 | 9 | 42.4 | Aku nak baca pendapat kau kat komen. |
+
+## Muzik dan bunyi
+
+- `assets/audio/muzik.mp3`: muzik ElevenLabs dari video "tangguh kerja", diperlahankan sikit supaya cukup 45 saat
+- `sfx/kertas.mp3`: ElevenLabs. Bunyi lain dalam `sfx/`: Pixabay Content License (lihat `sfx/CREDITS.md`)
+
+## Cara bina semula video
+
+1. `node build.js`
+2. `node mix.js`
+3. `npx hyperframes render -f 30 -q high -o /tmp/gambar.mp4`
+4. `bash gabung.sh /tmp/gambar.mp4` (hasil dalam `siap/`)
