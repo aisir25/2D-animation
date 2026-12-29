@@ -1,6 +1,6 @@
 # Rangka: Kenapa RM9.90 nampak lebih murah daripada RM10?
 
-Status: **menunggu kelulusan pemilik**. Format 1080x1920, 30fps, anggaran 43 saat.
+Status: **menunggu kelulusan pemilik**. Format 1080x1920, 30fps, anggaran 45 saat.
 Mesej tunggal: harga yang nampak murah tak semestinya berbaloi.
 
 ## Identiti visual (cadangan untuk semua video)
@@ -23,4 +23,6 @@ Mesej tunggal: harga yang nampak murah tak semestinya berbaloi.
 | 6 | 25.0-30.5 | Sebab tu ia rasa jauh lebih murah, walaupun bezanya cuma satu syiling 10 sen. | Kaunter bayaran, merah bata lembut | Aiman terima baki satu syiling 10 sen, muka terkejut |
 | 7 | 30.5-35.5 | Lain kali, bundarkan harga dulu. RM9.90? Anggap saja RM10. | Kedai runcit, hijau segar | Aiman pusing tag, RM9.90 bertukar jadi RM10 |
 | 8 | 35.5-39.0 | Nampak murah, tak semestinya berbaloi. | Depan kedai waktu senja, biru | Aiman letak balik kotak yang tak perlu di rak luar kedai, Otak angguk |
-| 9 | 39.0-43.0 | Share dengan kawan yang selalu tertarik dengan harga promosi. | Pasar malam, ungu gelap berlampu | Aiman dan Otak pegang papan "Share dengan kawan", kawan muncul bawa banyak beg |
+| 9 | 39.0-45.0 | Aku pun selalu terkena. Kau pula, apa barang terakhir kau beli sebab nampak murah? Cerita kat komen. | Pasar malam, ungu gelap berlampu | Aiman pegang banyak beg sambil senyum malu, Otak angkat papan "Apa barang kau?", buih komen berisi ikon barang muncul satu-satu |
+
+CTA: ajak komen secara softsell (permintaan pemilik), menggantikan CTA share.
