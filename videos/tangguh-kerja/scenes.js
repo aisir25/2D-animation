@@ -71,4 +71,4 @@ function outdoor(sky, cloud, a, b, c) {
     + [[90, 1130], [960, 1080], [900, 1200], [120, 1330], [980, 1400]].map(([x, y]) => path(`M${x - 18} ${y} q4 -24 -6 -34 M${x} ${y} v-40 M${x + 18} ${y} q-4 -24 6 -34`, 'none', 7, c)).join('');
 }
 const subtitle = s => s.sub.map((l, i) => text(515, 1332 + i * 76, l, 64, s.col, `stroke="${s.halo}" stroke-width="16" paint-order="stroke" stroke-linejoin="round"`)).join('');
-module.exports = { scenes, subtitle };
+module.exports = { scenes, subtitle, room, outdoor, sitting, FLOOR };

@@ -1,5 +1,7 @@
 # Suara
 
+**Dipilih pemilik: versi B** (`assets/audio/suara-B.mp3`)
+
 - Suara: Adli Halim (ElevenLabs, voice_id `tU0GyEckane0XuHHCxUb`), model `eleven_v4`
 - Flow ElevenLabs: `Sv9JVtJ7lNgF6X0dWh0R`
 
