@@ -1,6 +1,6 @@
 # Rangka: Kenapa RM9.90 nampak lebih murah daripada RM10?
 
-Status: **rangka lulus, storyboard menunggu kelulusan**. Format 1080x1920, 30fps, anggaran 45 saat.
+Status: **rangka lulus, storyboard lulus, suara menunggu kelulusan**. Format 1080x1920, 30fps, anggaran 45 saat.
 Mesej tunggal: harga yang nampak murah tak semestinya berbaloi.
 
 ## Identiti visual (cadangan untuk semua video)
