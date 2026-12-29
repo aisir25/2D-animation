@@ -21,3 +21,15 @@ Masa mula setiap babak (saat), ikut suara sebenar:
 | Tamat suara | 41.9 | 41.9 |
 
 Rakaman asal ada dalam `assets/audio/asal/`. Fail `suara-A.mp3` dan `suara-B.mp3` dah dikuatkan.
+
+## Muzik dan bunyi
+
+- `assets/audio/muzik.mp3`, `sfx/kertas.mp3`, `sfx/jam.mp3`: dijana dengan ElevenLabs
+- Bunyi lain dalam `sfx/`: Pixabay Content License (lihat `sfx/CREDITS.md`)
+
+## Cara bina semula video
+
+1. `node build.js` (bina `index.html`)
+2. `node mix.js` (campur muzik dan bunyi)
+3. `npx hyperframes render -f 30 -q high -o /tmp/gambar.mp4`
+4. `bash gabung.sh /tmp/gambar.mp4` (hasil dalam `siap/`)

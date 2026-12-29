@@ -65,6 +65,7 @@ svg{display:block}
 ${sceneHTML}
 ${subHTML}
 <audio id="suara" src="assets/audio/suara-B.mp3" data-start="0" data-duration="${DUR}" data-track-index="5" data-volume="1"></audio>
+<audio id="muzik-bunyi" src="assets/audio/muzik-bunyi.wav" data-start="0" data-duration="${DUR}" data-track-index="6" data-volume="1"></audio>
 </div>
 <script src="anim.js"></script>
 </body></html>`);
