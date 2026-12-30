@@ -15,6 +15,9 @@ const reveal = (n, t, d = .45) => tl.fromTo(`#s${n}`, { clipPath: 'circle(0px at
 const fadeIn = (n, t, d = .2) => tl.fromTo(`#s${n}`, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
 function shake(n, t, a = 12) { tl.to(`#s${n}`, { scale: 1.03, duration: .04 }, t); [a, -a * .7, a * .4, 0].forEach((y, i) => tl.to(`#s${n}`, { y, duration: .06, ease: 'none' }, t + .04 + i * .06)); tl.to(`#s${n}`, { scale: 1, duration: .15 }, t + .28); }
 
+// gerak + zoom pada titik (ox,oy), ditulis terus sebagai koordinat supaya tepat
+const at = (ox, oy, dx, dy, k) => ({ attr: { transform: `translate(${(dx + ox * (1 - k)).toFixed(1)} ${(dy + oy * (1 - k)).toFixed(1)}) scale(${k.toFixed(2)})` } });
+
 // --- pembantu watak
 const dOf = (p, curve) => curve ? `M${p[0]} Q${p[1]} ${p[2]}` : `M${p.join(' L')}`;
 function pose(n, cls, p, t, d = .35, ease = 'power2.inOut', curve = false) {
@@ -45,7 +48,7 @@ for (let i = 0; i < 18; i++) { pose(1, i % 2 ? 'ab' : 'af', i % 2 ? ['50 -165', 
 pose(1, 'ab', ['50 -165', '124 -92', '218 -112'], 2.15, .1); pose(1, 'af', ['-46 -160', '20 -78', '186 -108'], 2.15, .1);
 tl.to(q(1, '.n0'), { scaleX: 1, duration: .8, ease: 'none' }, .4).to(q(1, '.n1'), { scaleX: 1, duration: .7, ease: 'none' }, 1.25); blink(1, 1.0); look(1, .3, 0, 1.6); look(1, 1, .7, 1.9);
 tl.fromTo(q(1, '.beam'), { opacity: 0, scaleY: .1, svgOrigin: '700 812' }, { opacity: 1, scaleY: 1, svgOrigin: '700 812', duration: .5, ease: 'power2.out' }, 2.2);
-document.querySelectorAll('#s1 .mg').forEach((el, i) => { const t = 2.35 + i * .13; const b = [[585, 640], [806, 400], [500, 330], [742, 580], [690, 300], [880, 560], [520, 520], [800, 690]][i]; tl.fromTo(el, { opacity: 0, scale: .1, x: 700 - b[0], y: 790 - b[1], svgOrigin: b.join(' ') }, { opacity: 1, scale: 1, x: 0, y: 0, svgOrigin: b.join(' '), duration: .65, ease: 'back.out(1.3)' }, t); for (let j = 0; j < 4; j++) tl.to(el, { y: j % 2 ? 0 : (i % 2 ? 14 : -14), duration: .5, ease: 'sine.inOut' }, t + .7 + j * .5); });
+document.querySelectorAll('#s1 .mg').forEach((el, i) => { const t = 2.35 + i * .13; const b = [[585, 640], [806, 400], [500, 330], [742, 580], [690, 300], [880, 560], [520, 520], [800, 690]][i]; const [bx, by] = b; tl.set(el, { opacity: 0 }, 0).to(el, { opacity: 1, duration: .1, ease: 'none' }, t); tl.fromTo(el, at(bx, by, 700 - bx, 790 - by, .1), { ...at(bx, by, 0, 0, 1), duration: .65, ease: 'back.out(1.3)' }, t); for (let j = 0; j < 4; j++) { const o = i % 2 ? 14 : -14, p = j % 2 ? [o, 0] : [0, o]; tl.fromTo(el, at(bx, by, 0, p[0], 1), { ...at(bx, by, 0, p[1], 1), duration: .5, ease: 'sine.inOut', immediateRender: false }, t + .7 + j * .5); } });
 look(1, 1, -.8, 2.45); mouth(1, 'grin', 2.5); head(1, -4, -4, 2.45); tl.to(q(1, '.brows'), { y: -6, duration: .15 }, 2.5); blink(1, 3.7);
 
 // 2 — ayat ditaip, kamera ikut
@@ -101,8 +104,7 @@ pose(6, 'cal', AL, 0, .01, 'none', true); pose(6, 'car', AR, 0, .01, 'none', tru
 
 // 7 — kejar roket
 fadeIn(7, 28.78, .18); cam(7, 400, 1000, 1.7, 0); wide(7, 29.0, 1.3); cam(7, 775, 420, 5.2, 30.65, .8, 'power2.in');
-tl.fromTo(q(7, '.ro'), { x: -760, y: 420 }, { x: 0, y: 0, duration: 1.1, ease: 'power2.out' }, 28.75); [[14, -16], [-8, 8], [0, 0]].forEach(([x, y], i) => tl.to(q(7, '.ro'), { x, y, duration: .28, ease: 'sine.inOut' }, 29.85 + i * .28));
-tl.to(q(7, '.ro'), { x: 285, y: -430, scale: .12, svgOrigin: '490 850', duration: .65, ease: 'power2.in' }, 30.68).set(q(7, '.ro'), { opacity: 0 }, 31.33);
+[[28.75, 1.1, [-760, 420, 1], [0, 0, 1], 'power2.out'], [29.85, .28, [0, 0, 1], [14, -16, 1], 'sine.inOut'], [30.13, .28, [14, -16, 1], [-8, 8, 1], 'sine.inOut'], [30.41, .27, [-8, 8, 1], [0, 0, 1], 'sine.inOut'], [30.68, .6, [0, 0, 1], [285, -430, .1], 'power1.in']].forEach(([t, d, a, b, ease], i) => tl.fromTo(q(7, '.ro'), at(490, 850, ...a), { ...at(490, 850, ...b), duration: d, ease, immediateRender: !i }, t)); tl.set(q(7, '.ro'), { opacity: 0 }, 31.4);
 tl.fromTo(q(7, '.dr0'), { x: 60, y: -40 }, { x: -60, y: 50, duration: 3.2, ease: 'none' }, 28.7); tl.fromTo(q(7, '.dr1'), { x: 90, y: -60 }, { x: -60, y: 50, duration: 3.2, ease: 'none' }, 28.7);
 for (let i = 0; i < 18; i++) tl.to(q(7, '.flame'), { scaleY: i % 2 ? 1 : 1.35, svgOrigin: '0 -40', duration: .1, ease: 'none' }, 28.8 + i * .1); for (let i = 0; i < 10; i++) tl.to(q(7, '.sp'), { opacity: i % 2 ? 1 : .35, duration: .16, ease: 'none' }, 28.8 + i * .16);
 look(7, .9, -.4, 0, '', 8); blink(7, 29.7, -4); pose(7, 'cal', ['-54 -186', '-120 -190', '-142 -238'], 29.3, .2, 'sine.inOut', true); wave(7, 'cal', ['-54 -186', '-116 -210', '-124 -270'], ['-54 -186', '-120 -190', '-142 -238'], 29.5, 6);
