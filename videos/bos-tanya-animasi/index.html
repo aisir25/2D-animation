@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920"><title>Bos tanya: siapa pandai buat animasi</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Nunito;font-weight:900;src:url("assets/fonts/nunito-latin-900-normal.woff2") format("woff2")}
+body{margin:0}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#14182b;font-family:Nunito,sans-serif;font-weight:900}
+.shot,#fx,.ov{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.shot{overflow:hidden}
+.cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.m{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.t span{display:inline-block}
+.t{position:absolute;width:1200px;display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1}
+.skrin{position:absolute;left:100px;top:440px;width:896px;height:590px;overflow:hidden}
+.skrin img{position:absolute;left:0;top:-230px;width:896px}
+#fx{z-index:20;overflow:hidden}.k{position:absolute;left:0;top:0;opacity:0}
+#kilat{position:absolute;inset:0;background:#fff;opacity:0}
+#kira{position:absolute;left:740px;top:300px;width:200px;height:200px;border-radius:100px;background:#1F2A44;color:#FFC04D;font-size:140px;line-height:196px;text-align:center;opacity:0}
+.sub{position:absolute;z-index:50;left:120px;top:1262px;width:790px;height:176px}
+.sl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:72px;line-height:82px;color:#fff;-webkit-text-stroke:14px #14182b;paint-order:stroke fill;stroke-linejoin:round}
+.sl b{font-weight:900}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="52" data-width="1080" data-height="1920">
+<div id="shot1" class="clip shot" data-start="0" data-duration="0.92" data-track-index="0"><div class="cam" id="c1"><img class="m" src="gambar/01-bos-tanya.png"></div></div>
+<div id="shot2" class="clip shot" data-start="0.92" data-duration="1.58" data-track-index="1"><div class="cam" id="c2"><img class="m" src="gambar/01-bos-tanya.png"></div></div>
+<div id="shot3" class="clip shot" data-start="2.5" data-duration="4.5" data-track-index="0"><div class="cam" id="c3"><img class="m" src="gambar/02b-tunjuk-aircond.png"></div></div>
+<div id="shot4" class="clip shot" data-start="7" data-duration="2.25" data-track-index="1"><div class="cam" id="c4"><img class="m" src="gambar/03a-tepuk-tangan.png"></div></div>
+<div id="shot5" class="clip shot" data-start="9.25" data-duration="1.95" data-track-index="0"><div class="cam" id="c5"><img class="m" src="gambar/03b-kalendar.png"><div class="t" id="esok" style="left:-290px;top:361px;height:208px;font-size:104px;color:#D9342B"><span>ESOK</span></div></div></div>
+<div id="shot6" class="clip shot" data-start="11.2" data-duration="1.3" data-track-index="1"><div class="cam" id="c6"><img class="m" src="gambar/04a-laptop.png"></div></div>
+<div id="shot7" class="clip shot" data-start="12.5" data-duration="2.48" data-track-index="0"><div class="cam" id="c7"><img class="m" src="gambar/04b-taip.png"><div class="t" id="taip" style="left:-59px;top:671px;height:84px;font-size:42px;color:#1F2A44"><span>buatkan saya video yang best</span></div></div></div>
+<div id="shot8" class="clip shot" data-start="14.98" data-duration="1.97" data-track-index="1"><div class="cam" id="c8"><img class="m" src="gambar/05a-kucing-skrin.png"></div></div>
+<div id="shot9" class="clip shot" data-start="16.95" data-duration="2.13" data-track-index="0"><div class="cam" id="c9"><img class="m" src="gambar/05b-enam-kaki.png"></div></div>
+<div id="shot10" class="clip shot" data-start="19.08" data-duration="1.28" data-track-index="1"><div class="cam" id="c10"><img class="m" src="gambar/04a-laptop.png"></div></div>
+<div id="shot11" class="clip shot" data-start="20.36" data-duration="1.19" data-track-index="0"><div class="cam" id="c11"><img class="m" src="gambar/06a-bos-diam.png"></div></div>
+<div id="shot12" class="clip shot" data-start="21.55" data-duration="2.23" data-track-index="1"><div class="cam" id="c12"><img class="m" src="gambar/06b-jam.png"><svg class="ov" viewBox="0 0 1080 1920"><g stroke-linecap="round" fill="none"><path id="jarum-jam" d="M538 462L538 330" stroke="#1b1b1b" stroke-width="18"/><path id="jarum-minit" d="M538 462L538 240" stroke="#1b1b1b" stroke-width="12"/><path id="jarum-saat" d="M538 500L538 220" stroke="#D9342B" stroke-width="6"/></g><circle cx="538" cy="462" r="16"/></svg></div></div>
+<div id="shot13" class="clip shot" data-start="23.78" data-duration="2.34" data-track-index="0"><div class="cam" id="c13"><img class="m" src="gambar/07a-kucing-keluar.png"></div></div>
+<div id="shot14" class="clip shot" data-start="26.12" data-duration="1.6" data-track-index="1"><div class="cam" id="c14"><img class="m" src="gambar/07b-kucing-cakap.png"></div></div>
+<div id="shot15" class="clip shot" data-start="27.72" data-duration="1.63" data-track-index="0"><div class="cam" id="c15"><img class="m" src="gambar/07b-kucing-cakap.png"></div></div>
+<div id="shot16" class="clip shot" data-start="29.35" data-duration="0.6" data-track-index="1"><div class="cam" id="c16"><img class="m" src="gambar/08a-papan-putih.png"><div class="t" id="senarai-1-1" style="left:160px;top:246px;height:128px;font-size:64px;color:#1E7FB8"><span>1. Cerita</span></div></div></div>
+<div id="shot17" class="clip shot" data-start="29.95" data-duration="1.2" data-track-index="0"><div class="cam" id="c17"><img class="m" src="gambar/08b-tulis-cerita.png"></div></div>
+<div id="shot18" class="clip shot" data-start="31.15" data-duration="0.6" data-track-index="1"><div class="cam" id="c18"><img class="m" src="gambar/08a-papan-putih.png"><div class="t" id="senarai-2-1" style="left:160px;top:246px;height:128px;font-size:64px;color:#1E7FB8"><span>1. Cerita</span></div><div class="t" id="senarai-2-2" style="left:160px;top:331px;height:128px;font-size:64px;color:#D9622B"><span>2. Babak</span></div></div></div>
+<div id="shot19" class="clip shot" data-start="31.75" data-duration="1.3" data-track-index="0"><div class="cam" id="c19"><img class="m" src="gambar/08c-papan-babak.png"></div></div>
+<div id="shot20" class="clip shot" data-start="33.05" data-duration="0.55" data-track-index="1"><div class="cam" id="c20"><img class="m" src="gambar/08a-papan-putih.png"><div class="t" id="senarai-3-1" style="left:160px;top:246px;height:128px;font-size:64px;color:#1E7FB8"><span>1. Cerita</span></div><div class="t" id="senarai-3-2" style="left:160px;top:331px;height:128px;font-size:64px;color:#D9622B"><span>2. Babak</span></div><div class="t" id="senarai-3-3" style="left:160px;top:416px;height:128px;font-size:64px;color:#2B8F5B"><span>3. Watak</span></div></div></div>
+<div id="shot21" class="clip shot" data-start="33.6" data-duration="1.75" data-track-index="0"><div class="cam" id="c21"><img class="m" src="gambar/08d-kaki-enam.png"></div></div>
+<div id="shot22" class="clip shot" data-start="35.35" data-duration="1.4" data-track-index="1"><div class="cam" id="c22"><img class="m" src="gambar/08e-kucing-normal.png"></div></div>
+<div id="shot23" class="clip shot" data-start="36.75" data-duration="1.7" data-track-index="0"><div class="cam" id="c23"><img class="m" src="gambar/08f-lompat.png"></div></div>
+<div id="shot24" class="clip shot" data-start="38.45" data-duration="0.97" data-track-index="1"><div class="cam" id="c24"><img class="m" src="gambar/05a-kucing-skrin.png"><div class="skrin"><img src="gambar/08f-lompat.png" id="skrin-img"></div></div></div>
+<div id="shot25" class="clip shot" data-start="39.42" data-duration="1.85" data-track-index="0"><div class="cam" id="c25"><img class="m" src="gambar/09a-bos-menangis.png"></div></div>
+<div id="shot26" class="clip shot" data-start="41.27" data-duration="2.03" data-track-index="1"><div class="cam" id="c26"><img class="m" src="gambar/09b-tanda-nama.png"><div class="t" id="nama" style="left:-70px;top:872px;height:108px;font-size:54px;color:#4A2C08"><span>Pengarah Animasi</span></div></div></div>
+<div id="shot27" class="clip shot" data-start="43.3" data-duration="2.82" data-track-index="0"><div class="cam" id="c27"><img class="m" src="gambar/10-masih-bocor.png"><div class="t" id="nama2" style="left:-61px;top:1114px;height:76px;font-size:38px;color:#4A2C08"><span>Pengarah Animasi</span></div></div></div>
+<div id="shot28" class="clip shot" data-start="46.12" data-duration="2.96" data-track-index="1"><div class="cam" id="c28"><img class="m" src="gambar/11a-papan-bio.png"><div class="t" id="bio" style="left:-123px;top:714px;height:232px;font-size:116px;color:#C8431F"><span>Link di bio</span></div><div class="t" id="bio-kecil" style="left:-123px;top:900px;height:100px;font-size:50px;color:#1F5F5B"><span>Workflow penuh</span></div></div></div>
+<div id="shot29" class="clip shot" data-start="49.08" data-duration="1.77" data-track-index="0"><div class="cam" id="c29"><img class="m" src="gambar/11b-bos-intai.png"></div></div>
+<div id="shot30" class="clip shot" data-start="50.85" data-duration="1.15" data-track-index="1"><div class="cam" id="c30"><img class="m" src="gambar/11a-papan-bio.png"><div class="t" id="bio2" style="left:-123px;top:714px;height:232px;font-size:116px;color:#C8431F"><span>Link di bio</span></div><div class="t" id="bio2-kecil" style="left:-123px;top:900px;height:100px;font-size:50px;color:#1F5F5B"><span>Workflow penuh</span></div></div></div>
+<div id="fx"><div id="kira">1</div><div id="kilat"></div></div>
+<div id="sub1" class="clip sub" data-start="0.06" data-duration="0.86" data-track-index="2"><div class="sl" id="l1"><span>Bos tanya,</span></div></div>
+<div id="sub2" class="clip sub" data-start="0.92" data-duration="1.58" data-track-index="2"><div class="sl" id="l2"><span>siapa pandai<br><b style="color:#FF8A7A">buat animasi?</b></span></div></div>
+<div id="sub3" class="clip sub" data-start="2.6" data-duration="1.46" data-track-index="2"><div class="sl" id="l3"><span>Awak <b style="color:#7FE3FF">angkat<br>tangan.</b></span></div></div>
+<div id="sub4" class="clip sub" data-start="4.06" data-duration="1.49" data-track-index="2"><div class="sl" id="l4"><span>Padahal awak<br>cuma nak tunjuk</span></div></div>
+<div id="sub5" class="clip sub" data-start="5.55" data-duration="1.4" data-track-index="2"><div class="sl" id="l5"><span><b style="color:#7FE3FF">aircond bocor.</b></span></div></div>
+<div id="sub6" class="clip sub" data-start="7.02" data-duration="1.23" data-track-index="2"><div class="sl" id="l6"><span>Sekarang<br>satu pejabat</span></div></div>
+<div id="sub7" class="clip sub" data-start="8.25" data-duration="1" data-track-index="2"><div class="sl" id="l7"><span><b style="color:#FFB347">tepuk tangan.</b></span></div></div>
+<div id="sub8" class="clip sub" data-start="9.25" data-duration="1.1" data-track-index="2"><div class="sl" id="l8"><span>Dan video tu<br>kena siap</span></div></div>
+<div id="sub9" class="clip sub" data-start="10.35" data-duration="0.85" data-track-index="2"><div class="sl" id="l9"><span><b style="color:#FFB347">esok.</b></span></div></div>
+<div id="sub10" class="clip sub" data-start="11.25" data-duration="1.25" data-track-index="2"><div class="sl" id="l10"><span>Awak buka<br><b style="color:#6FD3FF">laptop,</b></span></div></div>
+<div id="sub11" class="clip sub" data-start="12.5" data-duration="0.78" data-track-index="2"><div class="sl" id="l11"><span>dan taip:</span></div></div>
+<div id="sub12" class="clip sub" data-start="13.28" data-duration="1.7" data-track-index="2"><div class="sl" id="l12"><span>buatkan saya<br><b style="color:#6FD3FF">video yang best.</b></span></div></div>
+<div id="sub13" class="clip sub" data-start="15" data-duration="1.95" data-track-index="2"><div class="sl" id="l13"><span>AI bagi awak<br><b style="color:#FFC04D">seekor kucing.</b></span></div></div>
+<div id="sub14" class="clip sub" data-start="16.95" data-duration="1.03" data-track-index="2"><div class="sl" id="l14"><span>Kaki <b style="color:#FFC04D">enam.</b></span></div></div>
+<div id="sub15" class="clip sub" data-start="17.98" data-duration="1.1" data-track-index="2"><div class="sl" id="l15"><span>Pakai <b style="color:#FFC04D">tali leher.</b></span></div></div>
+<div id="sub16" class="clip sub" data-start="19.1" data-duration="1.26" data-track-index="2"><div class="sl" id="l16"><span>Awak <b style="color:#F2C6A0">hantar<br>juga.</b></span></div></div>
+<div id="sub17" class="clip sub" data-start="20.36" data-duration="1.19" data-track-index="2"><div class="sl" id="l17"><span>Bos <b style="color:#F2C6A0">diam.</b></span></div></div>
+<div id="sub18" class="clip sub" data-start="22.48" data-duration="1.27" data-track-index="2"><div class="sl" id="l18"><span><b style="color:#F2C6A0">Lama.</b></span></div></div>
+<div id="sub19" class="clip sub" data-start="23.8" data-duration="1.48" data-track-index="2"><div class="sl" id="l19"><span>Lepas tu,<br>kucing tu</span></div></div>
+<div id="sub20" class="clip sub" data-start="25.28" data-duration="0.84" data-track-index="2"><div class="sl" id="l20"><span><b style="color:#FFA45C">bersuara:</b></span></div></div>
+<div id="sub21" class="clip sub" data-start="26.2" data-duration="1.52" data-track-index="2"><div class="sl" id="l21"><span>masalahnya<br><b style="color:#FFA45C">bukan AI,</b></span></div></div>
+<div id="sub22" class="clip sub" data-start="27.72" data-duration="1.58" data-track-index="2"><div class="sl" id="l22"><span>tapi<br><b style="color:#FFA45C">arahan awak.</b></span></div></div>
+<div id="sub23" class="clip sub" data-start="29.4" data-duration="0.55" data-track-index="2"><div class="sl" id="l23"><span><b style="color:#7DF0C0">Satu,</b></span></div></div>
+<div id="sub24" class="clip sub" data-start="29.95" data-duration="1.2" data-track-index="2"><div class="sl" id="l24"><span><b style="color:#7DF0C0">tulis cerita</b><br>dulu.</span></div></div>
+<div id="sub25" class="clip sub" data-start="31.15" data-duration="0.6" data-track-index="2"><div class="sl" id="l25"><span><b style="color:#7DF0C0">Dua,</b></span></div></div>
+<div id="sub26" class="clip sub" data-start="31.75" data-duration="1.3" data-track-index="2"><div class="sl" id="l26"><span>pecahkan<br><b style="color:#7DF0C0">jadi babak.</b></span></div></div>
+<div id="sub27" class="clip sub" data-start="33.05" data-duration="0.55" data-track-index="2"><div class="sl" id="l27"><span><b style="color:#7DF0C0">Tiga,</b></span></div></div>
+<div id="sub28" class="clip sub" data-start="33.6" data-duration="1.52" data-track-index="2"><div class="sl" id="l28"><span>tetapkan<br><b style="color:#7DF0C0">rupa watak,</b></span></div></div>
+<div id="sub29" class="clip sub" data-start="35.12" data-duration="1.63" data-track-index="2"><div class="sl" id="l29"><span>supaya kaki dia<br><b style="color:#7DF0C0">tak bertambah.</b></span></div></div>
+<div id="sub30" class="clip sub" data-start="36.78" data-duration="1.67" data-track-index="2"><div class="sl" id="l30"><span>Baru suruh AI<br><b style="color:#7DF0C0">gerakkan.</b></span></div></div>
+<div id="sub31" class="clip sub" data-start="38.5" data-duration="1.65" data-track-index="2"><div class="sl" id="l31"><span>Esoknya,<br><b style="color:#FFD27A">video siap.</b></span></div></div>
+<div id="sub32" class="clip sub" data-start="40.15" data-duration="1.12" data-track-index="2"><div class="sl" id="l32"><span>Bos <b style="color:#FFD27A">menangis.</b></span></div></div>
+<div id="sub33" class="clip sub" data-start="41.27" data-duration="0.83" data-track-index="2"><div class="sl" id="l33"><span>Awak terus jadi</span></div></div>
+<div id="sub34" class="clip sub" data-start="42.1" data-duration="1.2" data-track-index="2"><div class="sl" id="l34"><span><b style="color:#FFD27A">Pengarah<br>Animasi.</b></span></div></div>
+<div id="sub35" class="clip sub" data-start="43.34" data-duration="0.81" data-track-index="2"><div class="sl" id="l35"><span>Aircond?</span></div></div>
+<div id="sub36" class="clip sub" data-start="44.65" data-duration="1.35" data-track-index="2"><div class="sl" id="l36"><span><b style="color:#7FE3FF">Masih bocor.</b></span></div></div>
+<div id="sub37" class="clip sub" data-start="46.2" data-duration="1.55" data-track-index="2"><div class="sl" id="l37"><span>Kalau nak belajar<br><b style="color:#FFB199">workflow penuh,</b></span></div></div>
+<div id="sub38" class="clip sub" data-start="47.75" data-duration="1.33" data-track-index="2"><div class="sl" id="l38"><span>tekan <b style="color:#FFB199">link<br>dekat bio.</b></span></div></div>
+<div id="sub39" class="clip sub" data-start="49.15" data-duration="1.7" data-track-index="2"><div class="sl" id="l39"><span>Sebelum bos awak<br><b style="color:#FFB199">pula yang tanya.</b></span></div></div>
+<audio id="suara" src="assets/audio/suara.mp3" data-start="0" data-duration="52" data-track-index="5" data-volume="1"></audio>
+
+</div>
+<script src="anim.js"></script>
+</body></html>
