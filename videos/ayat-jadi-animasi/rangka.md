@@ -1,6 +1,6 @@
 # Rangka: Macam mana satu ayat boleh menjadi animasi 2D?
 
-Status: **rangka lulus, storyboard lulus, suara menunggu kelulusan**. Format 1080x1920, 30fps, anggaran 42 saat.
+Status: **rangka lulus, storyboard lulus, suara lulus, preview menunggu kelulusan**. Format 1080x1920, 30fps, anggaran 42 saat.
 Mesej tunggal: animasi bermula dengan satu ayat, kemudian dibina langkah demi langkah.
 Gaya: identiti visual sama macam video RM9.90 (garis luar #1F2A44, warna rata, Nunito). Kata ganti: "awak".
 Watak: Aiman (penulis), Otak (pembantu), dan watak baru Kucing (oren, baju angkasa), semua badan penuh.

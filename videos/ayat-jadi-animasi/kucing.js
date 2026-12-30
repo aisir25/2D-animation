@@ -13,14 +13,14 @@ function catFace({ look = [0, 0], mood = 'grin', happy = false }) {
 function cat(o = {}) {
   const arm = (k, p) => cl(k, limb(p, 30, SUIT) + `<g class="hand" transform="translate(${p[2]})">${circ(0, 0, 18, OR)}</g>`);
   const legs = o.legs || [['-30 -112', '-34 -60', '-34 -20'], ['30 -112', '34 -60', '34 -20']];
-  const foot = (p, d) => { const [x, y] = p[2].split(' ').map(Number); return ell(x + d * 8, y + 10, 30, 16, OR2, 6); };
+  const foot = (p, d) => { const [x, y] = p[2].split(' ').map(Number); return `<g class="hand" transform="translate(${x} ${y})">${ell(d * 8, 10, 30, 16, OR2, 6)}</g>`; };
   const al = arm('cal', o.al || ['-54 -186', '-104 -150', '-92 -104']), ar = arm('car', o.ar || ['54 -186', '104 -150', '92 -104']);
   return cl('tail', path('M40 -112 C120 -96 134 -150 112 -196', 'none', 34) + path('M40 -112 C120 -96 134 -150 112 -196', 'none', 22, OR) + path('M116 -180 Q118 -190 112 -196', 'none', 22, '#FFF1DC'))
     + cl('cll', bent(legs[0], 36, SUIT) + foot(legs[0], -1)) + cl('clr', bent(legs[1], 36, SUIT) + foot(legs[1], 1)) + (o.armsFront ? '' : al + ar)
     + cl('cbody', path('M-52 -212 C-74 -170 -70 -110 -58 -92 C-30 -82 30 -82 58 -92 C70 -110 74 -170 52 -212 Z', SUIT) + path('M-64 -120 H64', 'none', 12, OR) + rect(-28, -182, 56, 40, 8, SUIT2, 5) + circ(-12, -162, 6, '#F0564A', 0) + circ(8, -162, 6, '#2FA65A', 0))
     + cl('chead', `<g transform="translate(0 -278)">` + path('M-78 -30 L-84 -104 L-28 -66 Z', OR) + path('M78 -30 L84 -104 L28 -66 Z', OR) + path('M-70 -46 L-73 -82 L-46 -64 Z', '#F9B7C4', 0) + path('M70 -46 L73 -82 L46 -64 Z', '#F9B7C4', 0)
       + ell(0, 0, 90, 74, OR, 6) + ell(0, 34, 46, 32, '#FFE3C2') + path('M0 -70 V-44 M-22 -66 L-17 -46 M22 -66 L17 -46', 'none', 8, OR2) + catFace(o) + '</g>')
-    + (o.helmet ? cl('helm', `<circle cx="0" cy="-292" r="126" fill="#CFEFFF" fill-opacity=".09" ${R.st(6)}/>` + path('M-82 -350 Q-62 -386 -30 -396', 'none', 10, '#fff') + rect(-60, -222, 120, 24, 12, SUIT2)) : ell(0, -210, 48, 11, SUIT2, 5))
+    + (o.helmet ? cl('helm', `<circle cx="0" cy="-292" r="126" fill="#CFEFFF" fill-opacity=".09" ${R.st(6)}/>` + path('M-82 -350 Q-62 -386 -30 -396', 'none', 10, '#fff') + rect(-60, -222, 120, 24, 12, SUIT2)) : cl('cbody', ell(0, -210, 48, 11, SUIT2, 5)))
     + (o.armsFront ? al + ar : '');
 }
 // roket menghadap atas; dasar kaki di (0,0), tinggi sekitar 470
@@ -31,4 +31,4 @@ const moon = r => circ(0, 0, r, '#FFF1B8') + [[-.35, -.3, .2], [.3, .1, .26], [-
 const earth = r => circ(0, 0, r, '#5BB6EE') + path(`M${-r * .7} ${-r * .3} q${r * .3} ${-r * .5} ${r * .6} ${-r * .2} q${r * .2} ${r * .3} ${-r * .2} ${r * .4} q${-r * .3} ${r * .1} ${-r * .4} ${-r * .2} Z M${r * .1} ${r * .25} q${r * .4} ${-r * .2} ${r * .6} ${r * .05} q${-r * .1} ${r * .5} ${-r * .5} ${r * .4} Z`, '#63BE72', 4);
 // jadikan apa-apa lukisan sebagai lakaran pensel
 const sketch = s => s.replace(/fill="#[0-9A-Fa-f]{3,6}"/g, m => m.includes(INK) ? m : 'fill="#FFFDF4"').replace(/stroke="#[0-9A-Fa-f]{3,6}"/g, m => m.includes(INK) ? 'stroke="#56617E"' : 'stroke="#FFFDF4"');
-module.exports = { cat, rocket, moon, earth, sketch, cl };
+module.exports = { cat, rocket, moon, earth, sketch, cl, flame };
