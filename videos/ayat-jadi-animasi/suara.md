@@ -25,3 +25,16 @@ Masa mula ayat (saat):
 | 8 | 33.8 | Semuanya bermula dengan satu ayat. |
 | 9 | 36.6 | Kalau nak belajar workflow menghasilkan animasi macam ni, |
 | 9 | 39.6 | link ada dekat bio. |
+
+## Muzik dan bunyi
+
+- `assets/audio/muzik.mp3`: muzik ElevenLabs dari video "tangguh kerja" (guna semula). Dinaikkan pada 30.4 hingga 33.8 masa roket mendarat
+- `sfx/kertas.mp3`: ElevenLabs. Bunyi lain dalam `sfx/`: Pixabay Content License (lihat `sfx/CREDITS.md`)
+- Bunyi enjin roket dijana dengan FFmpeg dalam `mix.js`
+
+## Cara bina semula video
+
+1. `node build.js`
+2. `node mix.js`
+3. `npx hyperframes render -f 30 -q high -o /tmp/gambar.mp4`
+4. `bash gabung.sh /tmp/gambar.mp4`
