@@ -1,6 +1,6 @@
 # Bos tanya: siapa pandai buat animasi?
 
-Status: **rangka dan cara campuran lulus, watak 3D menunggu kelulusan**
+Status: **rangka, cara campuran dan watak lulus, storyboard menunggu kelulusan**
 
 - 9:16, 1080x1920, 30fps, anggaran 52 saat (had 45 hingga 55)
 - Gaya: 3D kartun macam patung mainan, potongan laju, muka lucu. Watak dan cerita asal kita sendiri
