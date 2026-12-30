@@ -7,7 +7,7 @@ const shots = SHOT.map(([a, b, f, cam, x = ''], i) => {
   if (k[0] === 'klip' && ada(`klip/${k[1]}.mp4`)) return `<div class="cam" id="c${n}"><video id="v${n}" class="clip m" src="klip/${k[1]}.mp4" muted playsinline ${t}></video></div>`;
   return `<div id="shot${n}" class="clip shot" ${t}><div class="cam" id="c${n}"><img class="m" src="gambar/${k[2] || f}.png">${x}</div></div>`;
 }).join('\n');
-const subs = SUB.map(([a, b, k, s], i) => `<div id="sub${i + 1}" class="clip sub" data-start="${a}" data-duration="${r3(b - a)}" data-track-index="2"><div class="sl" id="l${i + 1}"><span>${s.replace(/\*(.+?)\*/g, `<b style="color:${k}">$1</b>`)}</span></div></div>`).join('\n');
+const subs = SUB.map(([a, b, k, s, y], i) => `<div id="sub${i + 1}" class="clip sub"${y ? ` style="top:${y}px"` : ''} data-start="${a}" data-duration="${r3(b - a)}" data-track-index="2"><div class="sl" id="l${i + 1}"><span>${s.replace(/\*(.+?)\*/g, `<b style="color:${k}">$1</b>`)}</span></div></div>`).join('\n');
 const mix = ada('assets/audio/muzik-bunyi.wav') ? `<audio id="muzik-bunyi" src="assets/audio/muzik-bunyi.wav" data-start="0" data-duration="${DUR}" data-track-index="6" data-volume="1"></audio>` : '';
 fs.writeFileSync(__dirname + '/index.html', `<!doctype html>
 <html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920"><title>Bos tanya: siapa pandai buat animasi</title>

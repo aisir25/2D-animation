@@ -33,7 +33,6 @@ tl.fromTo('#jarum-jam', { rotation: 45, svgOrigin: '538 462' }, { rotation: 135,
 gegar(15, 27.74, 12); muncul('#senarai-1-1 span', 29.4, .25); muncul('#senarai-2-2 span', 31.2, .25); muncul('#senarai-3-3 span', 33.1, .25); kilat(35.35, .9);
 // babak 9: video siap, tanda nama
 tl.fromTo('#skrin-img', { x: -120, scale: 1.25 }, { x: 60, scale: 1.25, duration: .97, ease: 'none' }, 38.45); muncul('#nama span', 42.1, .3); konfeti(42.05, 43.3, 30);
-tl.fromTo('#nama2', { opacity: 0 }, { opacity: 1, duration: .2 }, 44.55);
 // babak 11
 muncul('#bio span', 46.35, .35); muncul('#bio-kecil span', 47.3, .3); tl.to('#bio span', { scale: 1.1, duration: .15, ease: 'power2.out' }, 48.1).to('#bio span', { scale: 1, duration: .3, ease: 'back.out(2)' }, 48.25);
 tl.to('#bio2 span', { scale: 1.08, duration: .18, ease: 'power2.out' }, 51.0).to('#bio2 span', { scale: 1, duration: .3, ease: 'power2.inOut' }, 51.18);

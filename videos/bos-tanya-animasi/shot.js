@@ -31,7 +31,7 @@ const SHOT = [
   [38.45, 39.42, '05a-kucing-skrin', [[38.45, 540, 860, 1.04], [38.45, 540, 740, 1.3, .97, IO]], '<div class="skrin"><img src="gambar/08f-lompat.png" id="skrin-img"></div>'],
   [39.42, 41.27, 'klip:babak-09:09a-bos-menangis', [[39.42, 540, 800, 1.02], [39.42, 520, 600, 1.35, 1.85, IO]]],
   [41.27, 43.3, '09b-tanda-nama', [[41.27, 540, 780, 1.4], [41.27, 540, 780, 1.34, .75, 'none'], [42.05, 540, 900, 1.24, .35, X], [42.4, 540, 860, 1.04, .9, IO]], T('nama', 530, 926, 54, 'Pengarah Animasi', '#4A2C08')],
-  [43.3, 46.12, '10-masih-bocor', [[43.3, 540, 260, 1.45], [43.3, 540, 320, 1.5, .8, 'none'], [44.1, 540, 900, 1.3, .55, IO], [44.65, 540, 900, 1.18, 1.47, 'none']], T('nama2', 539, 1152, 38, 'Pengarah Animasi', '#4A2C08')],
+  [43.3, 46.12, '10-masih-bocor', [[43.3, 540, 260, 1.78], [43.3, 540, 260, 1.84, .8, 'none'], [44.1, 540, 900, 1.3, .55, IO], [44.65, 540, 900, 1.18, 1.47, 'none']], T('nama2', 539, 1152, 38, 'Pengarah Animasi', '#4A2C08')],
   [46.12, 49.08, '11a-papan-bio', [[46.12, 540, 800, 1], [46.12, 520, 800, 1.05, 1.7, 'none'], [47.85, 480, 840, 1.2, .5, O], [48.35, 480, 840, 1.23, .73, 'none']], T('bio', 477, 830, 116, 'Link di bio', '#C8431F') + T('bio-kecil', 477, 950, 50, 'Workflow penuh', '#1F5F5B')],
   [49.08, 50.85, '11b-bos-intai', [[49.08, 480, 640, 1.05], [49.08, 480, 600, 1.35, 1.77, IO]]],
   [50.85, DUR, '11a-papan-bio', [[50.85, 540, 800, 1.08], [50.85, 540, 820, 1.02, .5, O], [51.35, 540, 820, 1.04, .65, 'none']], T('bio2', 477, 830, 116, 'Link di bio', '#C8431F') + T('bio2-kecil', 477, 950, 50, 'Workflow penuh', '#1F5F5B')],
@@ -49,7 +49,7 @@ const SUB = [
   [29.4, 29.95, c.ajar, '*Satu,*'], [29.95, 31.15, c.ajar, '*tulis cerita*<br>dulu.'], [31.15, 31.75, c.ajar, '*Dua,*'], [31.75, 33.05, c.ajar, 'pecahkan<br>*jadi babak.*'], [33.05, 33.6, c.ajar, '*Tiga,*'],
   [33.6, 35.12, c.ajar, 'tetapkan<br>*rupa watak,*'], [35.12, 36.75, c.ajar, 'supaya kaki dia<br>*tak bertambah.*'], [36.78, 38.45, c.ajar, 'Baru suruh AI<br>*gerakkan.*'],
   [38.5, 40.15, c.emas, 'Esoknya,<br>*video siap.*'], [40.15, 41.27, c.emas, 'Bos *menangis.*'], [41.27, 42.1, c.emas, 'Awak terus jadi'], [42.1, 43.3, c.emas, '*Pengarah<br>Animasi.*'],
-  [43.34, 44.15, c.air, 'Aircond?'], [44.65, 46.0, c.air, '*Masih bocor.*'],
+  [43.34, 44.15, c.air, 'Aircond?', 760], [44.65, 46.0, c.air, '*Masih bocor.*'],
   [46.2, 47.75, c.bio, 'Kalau nak belajar<br>*workflow penuh,*'], [47.75, 49.08, c.bio, 'tekan *link<br>dekat bio.*'], [49.15, 50.85, c.bio, 'Sebelum bos awak<br>*pula yang tanya.*'],
 ];
 module.exports = { DUR, SHOT, SUB };

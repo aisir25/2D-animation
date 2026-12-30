@@ -38,7 +38,7 @@ const f = w => `data:font/woff2;base64,${fs.readFileSync(path.join(__dirname, `a
   for (const [i, [t, m, d, k]] of A.entries()) {
     const img = fs.readFileSync(path.join(dir, t.toFixed(2).padStart(5, '0') + '.png')).toString('base64');
     await p.setContent(`<style>@font-face{font-family:N;font-weight:900;src:url(${f(900)})}@font-face{font-family:N;font-weight:700;src:url(${f(700)})}body{margin:0;background:#fff;font-family:N;color:#1F2A44}img{display:block;width:1080px;height:1920px}div{padding:30px 56px}b{font-size:42px;font-weight:900}p{font-size:42px;font-weight:700;line-height:1.25;margin:10px 0}i{font-style:normal;font-size:36px;font-weight:700;color:#5B6480}</style><img src="data:image/png;base64,${img}"><div><b>Gambar ${i + 1} · ${m}</b><p>“${d}”</p><i>Kamera (saat ${t}): ${k}</i></div>`);
-    await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: path.join(out, `gambar-${String(i + 1).padStart(2, '0')}.png`) });
+    await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: path.join(out, `gambar-${String(i + 1).padStart(2, '0')}.jpg`), type: 'jpeg', quality: 90 });
   }
   await b.close();
 })();

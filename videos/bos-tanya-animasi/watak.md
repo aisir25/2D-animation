@@ -24,3 +24,5 @@ Elakkan bendera dan peta dalam gambar babak: AI selalu silap lukis butirannya.
 | `babak-05.mp4` | `05b-enam-kaki` |
 | `babak-07.mp4` | `07a-kucing-keluar` |
 | `babak-09.mp4` | `09a-bos-menangis` |
+
+Air dalam `babak-02.mp4` asalnya melintas depan aircond; dibetulkan dengan `klip/tampal-02.sh` (klip asal dalam `klip/asal/`).
