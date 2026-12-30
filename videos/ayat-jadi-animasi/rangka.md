@@ -17,3 +17,23 @@ Ayat contoh sepanjang video: "Seekor kucing naik roket ke bulan."
 | 7 | 29.5-34.0 | Dan inilah hasilnya! | Angkasa, ungu biru | Animasi penuh: Kucing dalam roket terbang, mendarat dan melambai di bulan |
 | 8 | 34.0-37.0 | Semuanya bermula dengan satu ayat. | Bilik Aiman waktu pagi, jingga | Filem tadi main dalam skrin laptop, Aiman dan Otak gembira |
 | 9 | 37.0-42.0 | Kalau nak belajar workflow menghasilkan animasi macam ni, link ada dekat bio. | Studio cerah, hijau kebiruan | Aiman, Otak dan Kucing di sebelah papan "Link di bio" |
+
+## Pergerakan kamera (permintaan pemilik)
+
+| Babak | Kamera | Pertukaran ke babak seterusnya |
+| --- | --- | --- |
+| 1 | Mula rapat pada muka Aiman, zoom out tunjuk bilik dan cahaya dari laptop | Zoom masuk terus ke dalam skrin laptop |
+| 2 | Bergerak kiri ke kanan ikut perkataan yang ditaip, zoom sikit pada setiap perkataan penting | Zoom out, ayat jadi kertas pada papan gabus |
+| 3 | Geser dari kotak 1 ke 2 ke 3, kemudian zoom out tunjuk seluruh papan | Zoom masuk ke lakaran Kucing |
+| 4 | Naik turun ikut bahagian yang dilukis: kepala, badan, tangan, kaki, kemudian zoom out | Kertas terangkat, Kucing keluar ke pentas |
+| 5 | Zoom rapat pada mata (berkelip), zoom out (melambai), ikut naik turun (melompat), gegar kecil bila mendarat | Kamera naik ke atas |
+| 6 | Naik dari pentas ke angkasa, kemudian zoom out perlahan | Kamera kejar roket |
+| 7 | Ikut roket terbang, bintang bergerak lebih perlahan di belakang (parallax), zoom out besar tunjuk bulan | Zoom out sampai angkasa jadi skrin laptop |
+| 8 | Zoom out dari skrin laptop ke bilik Aiman (cermin kepada babak 1) | Geser ke kanan |
+| 9 | Zoom masuk perlahan ke papan "Link di bio", kemudian hampir diam | Tamat |
+
+Peraturan kamera:
+- Subtitle tak ikut kamera, sentiasa diam di tempat yang sama.
+- Bila kamera berhenti, semua teks dan grafik penting berada dalam safe zone.
+- Satu gerakan utama setiap masa, mula dan berhenti dengan lembut.
+- Latar, watak dan benda depan bergerak pada kelajuan berbeza (parallax) supaya nampak ada kedalaman.
